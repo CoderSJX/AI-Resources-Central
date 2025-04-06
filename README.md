@@ -635,7 +635,8 @@
 25. [pionxzh/chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) - 导出并分享你的ChatGPT聊天记录。
 26. [ianand/spreadsheets-are-all-you-need](https://github.com/ianand/spreadsheets-are-all-you-need) - 
 27. [majacinka/crewai-experiments](https://github.com/majacinka/crewai-experiments) - 使用本地模型和可通过应用程序接口（API）访问的模型进行实验。
-28. [thu-vu92/local-llms-analyse-finance](https://github.com/thu-vu92/local-llms-analyse-finance) - 
+28. [thu-vu92/local-llms-analyse-finance](https://github.com/thu-vu92/local-llms-analyse-finance) -
+29. [Gemini By Example](https://geminibyexample.com) - 一个通过带注释的代码示例来理解Gemini SDK的综合资源，提供实用的实现方法。
 
 ### 工作流自动化
 
