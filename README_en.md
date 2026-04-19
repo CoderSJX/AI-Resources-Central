@@ -342,6 +342,7 @@ Below is a partial list of selected AI projects categorized by different domains
 79. [google/generative-ai-swift](https://github.com/google/generative-ai-swift) - The official Swift library for the Google Gemini API.
 80. [pinecone-io/canopy](https://github.com/pinecone-io/canopy) - Retrieval Augmented Generation (RAG) framework and context engine driven by Pinecone.
 81. [safevideo/autollm](https://github.com/safevideo/autollm) - Ship RAG - based LLM web apps within seconds.
+82. [grug-group420/grugbot420](https://github.com/grug-group420/grugbot420) - A neuromorphic cognitive engine in Julia for multi-model AI orchestration. Deploys domain-expert AI specimens through architectural configuration.
 
 ### Model
 
