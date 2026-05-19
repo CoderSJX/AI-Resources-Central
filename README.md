@@ -1169,6 +1169,7 @@
 11. [lunary-ai/lunary](https://github.com/lunary-ai/lunary) - 大型语言模型（LLMs）的生产工具包包括可观测性、提示管理和评估。
 12. [dillionverma/llm.report](https://github.com/dillionverma/llm.report) - llm.report是一个针对OpenAI的开源平台，用于记录API请求、成本分析和提示优化。
 13. [whylabs/langkit](https://github.com/whylabs/langkit) - LangKit是一个用于大型语言模型（LLM）监控的开源工具包。它具有用于LLM可观测性的文本质量和情感分析等功能。
+14. [luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace) - 一个用于检查 AI 编码智能体会话的本地 TUI，支持成本、Token 用量、延迟、失败和报告查看。
 
 ### 视频生成
 
@@ -1211,4 +1212,4 @@
 
 本项目采用MIT许可证进行授权 - 详情参见[LICENSE](LICENSE)文件。
 
-## 
+##
