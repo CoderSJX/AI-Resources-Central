@@ -1166,6 +1166,7 @@ Below is a partial list of selected AI projects categorized by different domains
 11. [lunary-ai/lunary](https://github.com/lunary-ai/lunary) - The production toolkit for LLMs includes observability, prompt management and evaluations.
 12. [dillionverma/llm.report](https://github.com/dillionverma/llm.report) - llm.report is an open - source platform for OpenAI, used for logging API requests, cost analysis and prompt improvement.
 13. [whylabs/langkit](https://github.com/whylabs/langkit) - LangKit is an open - source toolkit for LLM monitoring. It has features like text quality and sentiment analysis for LLM observability.
+14. [luoyuctl/agenttrace](https://github.com/luoyuctl/agenttrace) - A local TUI for inspecting AI coding agent sessions, including cost, token usage, latency, failures and reports.
 
 ### Video generation
 
