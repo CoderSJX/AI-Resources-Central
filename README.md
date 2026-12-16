@@ -1142,6 +1142,7 @@
 5. [zenml-io/zenml](https://github.com/zenml-io/zenml) - ZenML：机器学习与操作之间的联系。
 6. [higgsfield-ai/higgsfield](https://github.com/higgsfield-ai/higgsfield) - 容错且高度可扩展的GPU编排，以及用于训练大规模模型的机器学习框架。
 7. [Haidra-Org/AI-Horde](https://github.com/Haidra-Org/AI-Horde) - 一个用于生成人工智能艺术和文本的众包分布式集群。
+8. [LambdaTest/embody](https://github.com/LambdaTest/embody) - TestMu Embody：AI 智能体通过一个托管 MCP 服务器按分钟租用真实机器（带 Xcode 的 macOS、iOS 模拟器、Linux 桌面、Android 模拟器、真实 Android 手机和 iPhone）；仓库含文档、Agent Skills 与安装 CLI，服务端为闭源托管服务。
 
 ### AI写作
 
