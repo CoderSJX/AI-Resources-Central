@@ -345,6 +345,7 @@
 79. [google/generative-ai-swift](https://github.com/google/generative-ai-swift) - 用于Google Gemini API的官方Swift库。
 80. [pinecone-io/canopy](https://github.com/pinecone-io/canopy) - 由Pinecone驱动的检索增强生成（RAG）框架和上下文引擎。
 81. [safevideo/autollm](https://github.com/safevideo/autollm) - 在数秒内推出基于检索增强生成（RAG）的大型语言模型（LLM）网络应用。
+82. [ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT 协议的开源自托管 AI API 网关 / Token 中转站系统（Go + React），兼容 OpenAI 与 Anthropic 并可跨协议转换，支持多上游密钥池与自动故障转移、按模型/分组/客户倍率计费与预付余额结算，以及 RPM/TPM 限流，可用 Docker 部署。
 
 ### 模型
 
