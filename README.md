@@ -605,6 +605,7 @@
 59. [kantord/SeaGOAT](https://github.com/kantord/SeaGOAT) - 采用本地优先方法的语义代码搜索引擎。
 60. [OpenAutoCoder/Agentless](https://github.com/OpenAutoCoder/Agentless) - 一种用于自动解决软件开发问题的无代理方法。
 61. [ferrislucas/promptr](https://github.com/ferrislucas/promptr) - Promptr是一个命令行界面（CLI）工具，它能使用通俗易懂的英语指示GPT3或GPT4修改代码库。
+62. [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ### AI教程
 
